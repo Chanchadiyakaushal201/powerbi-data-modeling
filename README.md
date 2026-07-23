@@ -77,7 +77,7 @@ Initially, the dataset contained multiple disconnected tables without an optimiz
 
 > 📷 **Before Data Model**
 
-<img src="https://github.com/Chanchadiyakaushal201/ikea-sales-operations-analytics/blob/dac46ab4069a2797bdf7751826e5fbf64d47c0ab/Assets/banner.png" alt="Image Description" width="900">
+<img src="https://github.com/Chanchadiyakaushal201/powerbi-data-modeling/blob/59e9e518667fd1edd65478406a094203eba960ed/Images/01-before-data-model.png" alt="Image Description" width="900">
 
 ---
 
@@ -100,7 +100,7 @@ The dataset was transformed into a clean Star Schema following Microsoft Power B
 
 > 📷 **Final Star Schema**
 
-<img src="https://github.com/Chanchadiyakaushal201/ikea-sales-operations-analytics/blob/dac46ab4069a2797bdf7751826e5fbf64d47c0ab/Assets/banner.png" alt="Image Description" width="900">
+<img src="https://github.com/Chanchadiyakaushal201/powerbi-data-modeling/blob/59e9e518667fd1edd65478406a094203eba960ed/Images/02-star-schema-model.png" alt="Image Description" width="900">
 
 ---
 
@@ -158,6 +158,10 @@ A reusable **Dim_Date** table was created to support consistent time-based analy
 
 The Date dimension is connected to the relevant Fact tables, enabling accurate date-based filtering and reporting.
 
+> 📷 **Date Dimension**
+
+<img src="https://github.com/Chanchadiyakaushal201/powerbi-data-modeling/blob/59e9e518667fd1edd65478406a094203eba960ed/Images/03-date-dimension-creation.png" width="900">
+
 ---
 
 # 🔐 Dynamic Row-Level Security (RLS)
@@ -173,7 +177,7 @@ Dynamic Row-Level Security (RLS) was implemented to restrict data visibility bas
 
 > 📷 **Dynamic RLS**
 
-<img src="https://github.com/Chanchadiyakaushal201/ikea-sales-operations-analytics/blob/dac46ab4069a2797bdf7751826e5fbf64d47c0ab/Assets/banner.png" alt="Image Description" width="900">
+<img src="https://github.com/Chanchadiyakaushal201/powerbi-data-modeling/blob/59e9e518667fd1edd65478406a094203eba960ed/Images/04-dynamic-row-level-security.png" alt="Image Description" width="900">
 
 ---
 
@@ -204,7 +208,7 @@ Example visual:
 
 > 📷 **Sample Report**
 
-<img src="https://github.com/Chanchadiyakaushal201/ikea-sales-operations-analytics/blob/dac46ab4069a2797bdf7751826e5fbf64d47c0ab/Assets/banner.png" alt="Image Description" width="900">
+<img src="https://github.com/Chanchadiyakaushal201/powerbi-data-modeling/blob/59e9e518667fd1edd65478406a094203eba960ed/Images/05-report-validation.png" alt="Image Description" width="900">
 
 ---
 
