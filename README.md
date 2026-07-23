@@ -152,9 +152,6 @@ A reusable **Dim_Date** table was created to support consistent time-based analy
 - Quarter
 - Month Number
 - Month Name
-- Week Number
-- Day
-- Day Name
 
 The Date dimension is connected to the relevant Fact tables, enabling accurate date-based filtering and reporting.
 
@@ -186,11 +183,9 @@ Dynamic Row-Level Security (RLS) was implemented to restrict data visibility bas
 Examples include:
 
 - Total Sales
-- Total Profit
-- Total Quantity
+- Total Orders
+- Total Active Customers
 - Average Sales
-- Running Total
-- Date-Based Aggregations
 
 ---
 
@@ -236,7 +231,6 @@ This project strengthened my understanding of:
 |------------|-------------|
 | Before Model | Raw disconnected model |
 | Star Schema | Final semantic model |
-| Relationship View | Optimized relationships |
 | Date Dimension | Dim_Date implementation |
 | RLS | Dynamic Row-Level Security |
 | Report | Date-wise reporting example |
@@ -253,12 +247,12 @@ powerbi-data-modeling
 ├── README.md
 │
 ├── images
-│   ├── before-model.png
-│   ├── star-schema.png
-│   ├── relationship-view.png
-│   ├── dim-date.png
-│   ├── rls.png
-│   └── report.png
+│   ├── 01-before-data-model.png
+│   ├── 02-star-schema-model.png
+│   ├── 03-date-dimension-creation.png
+│   ├── 04-dynamic-row-level-security.png
+│   └── 05-report-validation.png
+│   
 │
 └── LICENSE
 ```
@@ -290,5 +284,4 @@ Aspiring Data Analyst passionate about transforming raw data into meaningful bus
 
 ### Connect With Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/kaushalchanchadiya162
-- 💻 GitHub: https://github.com/Kaushalchanchadiya
+- 💼 LinkedIn: www.linkedin.com/in/kaushalchanchadiya162004
